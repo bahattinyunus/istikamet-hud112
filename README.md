@@ -93,3 +93,7 @@ Bu repo, tek bir yazarın metinleri değil; birlikte düşünen, hata yapan ama 
 Bu depoda yer alan düşünceler, kişisel ve zihinsel disiplin arayışlarına dayalı çıkarımlardır. Dini, ahlaki ve felsefi metinlerin yorumlanışı kişisel bakış açılarını yansıtır.
 
 > *"İstikamet sabit bir varış çizgisi değil; her an sapmaya hazır olan adımlarımızı dosdoğru kılmak için gösterdiğimiz kesintisiz, dinamik bir gayrettir."*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
